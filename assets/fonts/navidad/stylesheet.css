@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Mountains of Christmas';
+    src: url('Mountains-of-Christmas.woff2') format('woff2'),
+        url('Mountains-of-Christmas.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Twinkle Cuties';
+    src: url('Twinkle_Cuties.woff2') format('woff2'),
+        url('Twinkle_Cuties.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Candcu';
+    src: url('Candcu__.woff2') format('woff2'),
+        url('Candcu__.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
